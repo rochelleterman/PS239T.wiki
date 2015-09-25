@@ -1,5 +1,3 @@
-### Konrad Edited First!
-:-P
 ## Cheatsheets and resources
 
 1. [Python'2.7'Quick'Reference'Sheet](http://sleet.aos.wisc.edu/~gpetty/wp/wp-content/uploads/2011/10/Python_qr.pdf), and
