@@ -9,7 +9,7 @@ Also check out our list of resources [here](https://github.com/rochelleterman/PS
 
 * `a in b`: Test whether `a` is contained in `b`. `b` can be a string, list, tuple, set or dictionary.
 
-* `a not in b`: Test whether `a` is contained in `b`. `b` can be a string, list, tuple, set or dictionary.
+* `a not in b`: Returns true ir `a` is NOT contained in `b`. `b` can be a string, list, tuple, set or dictionary.
 
 * `type(obj)`: Returns the data type of an `obj`.
 
