@@ -70,9 +70,9 @@ DONUT
 
 * `list.index(obj)`: Returns index of first occurrence of `obj` in `list`; raises `ValueError` if `obj` not in `list.`
 
-* list.remove(obj): Removes first instance of `obj` in `list`; raises `ValueError` if `obj` not in `list.`
+* `list.remove(obj)`: Removes first instance of `obj` in `list`; raises `ValueError` if `obj` not in `list.`
 
-* list.sort(): Sorts `list` in order, in place.
+* `list.sort()`: Sorts `list` in order, in place.
 
 ## 4. Dictionaries
 
