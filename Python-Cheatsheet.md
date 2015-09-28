@@ -21,7 +21,7 @@ Also check out our list of resources [here](https://github.com/rochelleterman/PS
 
 * `len(seq)`: Returns the number of items in a sequence `seq`: a sequence can be a string, list, tuple, etc.
 
-* 1range(int)1: Returns a sequences of integers from 0 to `int`-1.
+* `range(int)`: Returns a sequences of integers from 0 to `int`-1.
 
 * `range(start, end, by)`: Returns a sequences of integers from `start` to `end`-1, in steps of `by`.
 
@@ -51,7 +51,7 @@ DONUT
 > "".join(l)
 "BillyBobThorton"
 > "--".join(l)
-"Billy--Bob--Thordon"
+"Billy--Bob--Thorton"
 ```
 
 * `string1.startswith(string2)`: Returns `True` if `string1` starts with `string2`. 
