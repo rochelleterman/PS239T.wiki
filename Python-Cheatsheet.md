@@ -48,9 +48,9 @@ DONUT
 
 ```python
 > l = ["Billy", "Bob", "Thorton"]
-> "".upper(l)
+> "".join(l)
 "BillyBobThorton"
-> "--".upper(l)
+> "--".join(l)
 "Billy--Bob--Thordon"
 ```
 
