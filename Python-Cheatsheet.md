@@ -7,9 +7,9 @@ Also check out our list of resources [here](https://github.com/rochelleterman/PS
 
 ## 1. Types and common operators / functions
 
-* `a in b`: Test whether `a` is contained in `b`. `b` can be a string, list, tuple, set or dictionary.
+* `a in b`: Test whether `a` is contained in `b` and returns True if so. `b` can be a string, list, tuple, set or dictionary.
 
-* `a not in b`: Returns true ir `a` is NOT contained in `b`. `b` can be a string, list, tuple, set or dictionary.
+* `a not in b`: Returns True ir `a` is NOT contained in `b`. `b` can be a string, list, tuple, set or dictionary.
 
 * `type(obj)`: Returns the data type of an `obj`.
 
@@ -41,7 +41,6 @@ Also check out our list of resources [here](https://github.com/rochelleterman/PS
 > s.upper()
 DONUT
 ```
-
 * `string.lowercase()`: Makes a `string` all lowercase.
 
 * `string.join(list)`: Concatenates each item in `list` with the delimiter `string`.
@@ -54,9 +53,11 @@ DONUT
 "Billy--Bob--Thorton"
 ```
 
-* `string1.startswith(string2)`: Returns `True` if `string1` starts with `string2`. 
+* `string1.startswith(string2)`: Returns `True` if `string1` starts with `string2`, `False` otherwise. 
 
-* `string1.endswith(string2)`: Returns `True` if `string1` ends with `string2`. 
+* `string1.endswith(string2)`: Returns `True` if `string1` ends with `string2`, `False` otherwise. 
+
+* `substring in string`: Returns `True` if `substring` is contained in `string`, `False` otherwise. 
 
 ## 3. Lists
 
@@ -74,10 +75,155 @@ DONUT
 
 * `list.sort()`: Sorts `list` in order, in place.
 
+* `list.count(obj)`: Returns an integer counting the number of occurrences of `obj` in `list`
+
+* `obj in list`: Returns `True` if `obt` is contained in `list`, `False` otherwise. 
+
 ## 4. Dictionaries
+
+* `dict[key]`: Returns the value paired with `key` in `dict`. `key` is usually a string. Can also be used in assignment:
+
+```python
+
+> dict = {} # make empty dictionary
+> dict['name'] = 'Barack Obama' # assign a key / value pair to `dict`
+> dict['name'] # lookup
+'Barack Obama'
+```
+
+* `key in dict`: Returns `True` if `dict` contains `key`, `False` otherwise. 
+
+* `dict.keys()`: Returns a list of `dict`'s keys.
+
+* `dict.values(): Returns a list of `dict`'s values.
+
+* `dict.items(): Returns a list of key / value pairs in `dict`. Each list item is a 2 item tuple. 
 
 ## 5. Conditionals
 
+* Conditional syntax:
+
+```python
+> if (boolean_exp):
+     do something
+> elif (boolean_exp):
+     do something
+> else:
+     do another thing
+```
+
+* Boolean operators: `and`, `or`, `not`
+
+```python
+> if (boolean_exp) and (boolean_exp):
+    do something
+```
+
 ## 6. Functions
 
+* define function
+
+```python
+> def function_name(arg1, arg2):
+     answer = arg1 + arg2
+     return(answer)
+```
+
+* call function
+
+```python
+> function_name(2, 3)
+5
+```
 ## 7. Loops
+
+* for loops:
+
+```python
+> for item in list:
+      do something
+```
+
+* alter every item in a list, and store those values in another list: 
+
+```python
+> orig_list = [1, 2, 3] # make list to iterate over
+> stored = [] # make empty list to store new values
+
+> for item in orig_list:
+      new_item = item + 2 # do something to each item, here we add 2
+      stored.append(new_item) # store that new item in the `stored` list.
+
+> stored
+[3, 4, 5]
+```
+
+* alter every item in a list and store those values in the same list
+
+```python
+> for index in range(len(orig_list)): # iterate over indices
+      orig_list[index] = orig_list[index] + 2
+
+> orig_list
+[3, 4, 5]
+```
+
+* iterate over indices + values at the same time using multiple iteration
+
+```python
+> fruit = ['apples', 'bananas', 'kiwis'
+
+> for val, index in enumerate(fruit):
+      print val, index
+
+0 'apples'
+1 'bananas'
+2 'kiwis'
+```
+
+## 7. Files
+
+* Read contents of file `example.txt` into variable `text`
+
+```python
+> with open('example.txt') as my_file:
+      text = my_file.read()
+```
+
+* Read in a file line by line, storing those lines as a list
+
+```python
+> stored = [] # create empty list to store lines
+> with open('example.txt') as my_file:
+     for line in my_file:
+         stored.append(line.strip()) # line.strip() will get rid of line breaks characters.
+```
+
+* Write a list to a file, with each item on its own line.
+
+```python
+bees = ['bears', 'beets', 'Battlestar Galactica']
+with open('example.txt', 'w') as new_file:
+    for i in bees:
+        new_file.write(i + '\n') # will write each item on its own line
+```
+
+* Read in a CSV as a list of dictionaries, with each dictionary representing a row and keys representing columns.
+
+```python
+> stored = [] # make empty list to store dictionaries
+> with open('example.csv', 'rU') as csvfile: # open file
+     reader = csv.DictReader(csvfile) # create a reader
+     for row in reader: # loop through rows
+         stored.append(row) # append each row to the list
+```
+
+* Write list of dictionaries as a CSV (note that each dictionary must have the same keys!)
+
+```python
+> keys = stored[0].keys() # get a list of the keys, which will be column names.
+> with open('example.csv', 'wb') as output_file:
+     dict_writer = csv.DictWriter(output_file, keys)
+     dict_writer.writeheader()
+     dict_writer.writerows(stored)
+```
