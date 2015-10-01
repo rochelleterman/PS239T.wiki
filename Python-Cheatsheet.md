@@ -17,7 +17,7 @@ Also check out our list of resources [here](https://github.com/rochelleterman/PS
 
 * `int(obj)`: Returns an integer representation of an `obj`,  i.e. `obj` coerced to an integer
 
-* `int(obj)`: Returns a float representation of an `obj`,  i.e. `obj` coerced to an float
+* `float(obj)`: Returns a float representation of an `obj`,  i.e. `obj` coerced to an float
 
 * `len(seq)`: Returns the number of items in a sequence `seq`: a sequence can be a string, list, tuple, etc.
 
