@@ -171,7 +171,7 @@ DONUT
 * iterate over indices + values at the same time using multiple iteration
 
 ```python
-> fruit = ['apples', 'bananas', 'kiwis'
+> fruit = ['apples', 'bananas', 'kiwis']
 
 > for val, index in enumerate(fruit):
       print val, index
