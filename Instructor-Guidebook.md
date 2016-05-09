@@ -23,6 +23,7 @@ Checklist for a good room:
 
 Good rooms:
 
+- Academic Innovation Studio (117 Dwinelle)
 
 ### 1.2 Schedule
 
