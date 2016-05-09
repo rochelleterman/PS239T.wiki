@@ -2,8 +2,8 @@ Welcome to the PS239T wiki!
 
 #### For Instructors
 
-[[Instructor Guidebook]]
+* [[Instructor Guidebook]]
 
 #### Cheat Sheets
 
-[[Python Cheatsheet]]
+* [[Python Cheatsheet]]
