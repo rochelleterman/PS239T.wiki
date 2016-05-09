@@ -15,13 +15,13 @@
 
 ### 1.1 The Room
 
-Checklist for a good room:
+**Checklist for a good room**
 - [ ] Projector
 - [ ] White board (not behind the projector)
 - [ ] Outlets
 - [ ] Forward-facing desks
 
-Good rooms:
+**Good rooms**
 
 - Academic Innovation Studio (117 Dwinelle)
 
@@ -31,11 +31,11 @@ Good rooms:
 
 ### 1.3 Personnel
 
-Fall 2016:
+**Fall 2016**
 - Rachel Bernhard (main instructor)
 - Laura Stoker (Instructor of Record)
 
-Fall 2015:
+**Fall 2015**
 - Rochelle Terman (main instructor)
 - Laura Stoker (Instructor of Record)
 - Chris Kennedy (hardware support)
