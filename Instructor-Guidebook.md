@@ -1,4 +1,4 @@
-# Logistics
+# 1. Logistics
 
 ## The Room
 
@@ -10,9 +10,13 @@
 
 ## Personnel
 
-- Chris Kennedy did hardware support Fall 2015
+- Chris Kennedy did hardware support (Fall 2015)
 
-# Curriculum
+## Financial Support
+
+- DH @ Berkeley grant (Fall 2015) provided support for curriculum development, and guest speakers / support.
+
+# 2. Curriculum
 
 ## Guest Lectures
 
@@ -20,4 +24,4 @@
 - Shinhye Choi on GeoSpatial Analysis
 - Zawadi Rucks Ahidiana-Massac on Qualitative Analysis
 
-# Assignments & Final Project
+# 3. Assignments & Final Project
