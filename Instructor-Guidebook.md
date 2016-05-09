@@ -16,8 +16,8 @@
 
 ## Guest Lectures
 
-- Fall 2015: 
--- Shinhye Choi on GeoSpatial Analysis
--- Zawadi Rucks Ahidiana-Massac on Qualitative Analysis
+### Fall 2015**
+- Shinhye Choi on GeoSpatial Analysis
+- Zawadi Rucks Ahidiana-Massac on Qualitative Analysis
 
 # Assignments & Final Project
