@@ -16,7 +16,7 @@
 
 ## Guest Lectures
 
-### Fall 2015**
+#### Fall 2015
 - Shinhye Choi on GeoSpatial Analysis
 - Zawadi Rucks Ahidiana-Massac on Qualitative Analysis
 
