@@ -6,7 +6,7 @@
 
 # 1. Logistics
 
-### The Room
+### 1.1 The Room
 
 Checklist for a good room:
 - [ ] Projector
@@ -17,11 +17,11 @@ Checklist for a good room:
 Good rooms:
 
 
-### Schedule
+### 1.2 Schedule
 
 - 2x a week, 2 hours each session
 
-### Personnel / Instructors
+### 2.3 Personnel / Instructors
 
 Fall 2016:
 - Rachel Bernhard (main instructor)
@@ -34,11 +34,25 @@ Fall 2015:
 - Shinhye Choi (guest speaker, GeoSpatial Analysis)
 - Zawadi Rucks Ahidiana-Massac (guest speaker, Qualitative Data Analysis)
 
-### Financial Support
+### 1.4 Financial Support
 
 - DH @ Berkeley grant (Fall 2015) provided support for curriculum development, and guest speakers / support.
 
 # 2. Curriculum
 
+### 2.1 Software
+
+### 2.2 Course Sites
+
+**bCourses**
+
+We use bCourses for:
+
+- Communication: We use bcourses for both announcements and student question. Students ask questions about class material and assignments through the bcourse website so that everyone can benefit from the discussion. 
+- Assignments: Students turn in their assignments (as PDFs) through bcourses, where the instructor grades and gives feedback. We also use bcourses to track attendance and calculate final grades.
+
+**Github**
+
+All course materials will be posted on Github at https://github.com/rochelleterman/PS239T, including class notes, code demonstrations, sample data, and assignments. Students are encouraged to submit pull requests to this repository, for example if they find a particularly helpful resource that would aid other students. Students are required to use GitHub for their final projects, which will be publicly available, unless they have special considerations (e.g. proprietary data).
 
 # 3. Assignments & Final Project
