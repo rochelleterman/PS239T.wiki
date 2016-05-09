@@ -1,7 +1,13 @@
 # Table of Contents
 
 * [1. Logistics](#1-logistics)
+  * [1.1 Room](#11-the-room)
+  * [1.2 Schedule](#12-schedule)
+  * [1.3 Personnel](#13-personnel)
+  * [1.4 Financial Support](#14-financial-support)
 * [2. Curriculum](#2-curriculum)
+  * [2.1 Software](#21-software)
+  * [2.2 Course Sites](#22-course-sites)
 * [3. Assignments & Final Projects](#3-assignments--final-project)
 
 # 1. Logistics
@@ -21,7 +27,7 @@ Good rooms:
 
 - 2x a week, 2 hours each session
 
-### 2.3 Personnel / Instructors
+### 1.3 Personnel
 
 Fall 2016:
 - Rachel Bernhard (main instructor)
