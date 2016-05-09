@@ -1,24 +1,24 @@
 # 1. Logistics
 
-## The Room
+### The Room
 
 - Needs both a projector and a whiteboard
 
-## Schedule
+### Schedule
 
 - 2x a week, 2 hours each session
 
-## Personnel
+### Personnel
 
 - Chris Kennedy did hardware support (Fall 2015)
 
-## Financial Support
+### Financial Support
 
 - DH @ Berkeley grant (Fall 2015) provided support for curriculum development, and guest speakers / support.
 
 # 2. Curriculum
 
-## Guest Lectures
+### Guest Lectures
 
 #### Fall 2015
 - Shinhye Choi on GeoSpatial Analysis
