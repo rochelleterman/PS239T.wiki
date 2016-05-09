@@ -1,4 +1,4 @@
-# Table of Contens
+# Table of Contents
 
 * [1. Logistics](#1-logistics)
 * [2. Curriculum](#2-curriculum)
