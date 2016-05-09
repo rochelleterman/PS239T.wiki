@@ -23,11 +23,11 @@ Good rooms:
 
 ### Personnel / Instructors
 
-#### Fall 2016
+Fall 2016:
 - Rachel Bernhard (main instructor)
 - Laura Stoker (Instructor of Record)
 
-#### Fall 2015
+Fall 2015:
 - Rochelle Terman (main instructor)
 - Laura Stoker (Instructor of Record)
 - Chris Kennedy (hardware support)
