@@ -21,9 +21,14 @@ Good rooms:
 
 - 2x a week, 2 hours each session
 
-### Personnel
+### Personnel / Instructors
 
-- Chris Kennedy did hardware support (Fall 2015)
+#### Fall 2015
+- Rochelle Terman (main instructor)
+- Laura Stoker (Instructor of Record)
+- Chris Kennedy (hardware support)
+- Shinhye Choi (guest speaker, GeoSpatial Analysis)
+- Zawadi Rucks Ahidiana-Massac (guest speaker, Qualitative Data Analysis)
 
 ### Financial Support
 
@@ -31,10 +36,5 @@ Good rooms:
 
 # 2. Curriculum
 
-### Guest Lectures
-
-#### Fall 2015
-- Shinhye Choi on GeoSpatial Analysis
-- Zawadi Rucks Ahidiana-Massac on Qualitative Analysis
 
 # 3. Assignments & Final Project
