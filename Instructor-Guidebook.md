@@ -8,7 +8,14 @@
 
 ### The Room
 
-- Needs both a projector and a whiteboard
+Checklist for a good room:
+- [ ] Projector
+- [ ] White board (not behind the projector)
+- [ ] Outlets
+- [ ] Forward-facing desks
+
+Good rooms:
+
 
 ### Schedule
 
