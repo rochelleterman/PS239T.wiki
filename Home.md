@@ -7,3 +7,6 @@ Welcome to the PS239T wiki!
 #### Cheat Sheets
 
 * [[Python Cheatsheet]]
+
+#### Syllabus Archive
+* [[Fall 2015 Syllabus]]
