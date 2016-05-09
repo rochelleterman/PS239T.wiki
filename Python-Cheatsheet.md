@@ -12,7 +12,7 @@
 
 ## External Cheat Sheets
 
-1. [Python 2.7 Quick Reference Sheet](http://sleet.aos.wisc.edu/~gpetty/wp/wp-content/uploads/2011/10/Python_qr.pdf]
+1. [Python 2.7 Quick Reference Sheet](http://sleet.aos.wisc.edu/~gpetty/wp/wp-content/uploads/2011/10/Python_qr.pdf)
 2. [Dave Child's Python cheatsheet](http://www.cheatography.com/davechild/cheat-sheets/python/)
 
 Also check out our list of resources [here](https://github.com/rochelleterman/PS239T/blob/master/C_resources.md)
