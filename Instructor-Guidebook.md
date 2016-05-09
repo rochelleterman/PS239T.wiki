@@ -5,10 +5,11 @@
   * [1.2 Schedule](#12-schedule)
   * [1.3 Personnel](#13-personnel)
   * [1.4 Financial Support](#14-financial-support)
-* [2. Curriculum](#2-curriculum)
+* [2. Technology](#2-technology)
   * [2.1 Software](#21-software)
   * [2.2 Course Sites](#22-course-sites)
-* [3. Assignments & Final Projects](#3-assignments--final-project)
+* [3. Curriculum](#3-curriculum)
+* [4. Assignments & Final Projects](#4-assignments--final-project)
 
 # 1. Logistics
 
@@ -44,7 +45,7 @@ Fall 2015:
 
 - DH @ Berkeley grant (Fall 2015) provided support for curriculum development, and guest speakers / support.
 
-# 2. Curriculum
+# 2. Technology
 
 ### 2.1 Software
 
@@ -61,4 +62,6 @@ We use bCourses for:
 
 All course materials will be posted on Github at https://github.com/rochelleterman/PS239T, including class notes, code demonstrations, sample data, and assignments. Students are encouraged to submit pull requests to this repository, for example if they find a particularly helpful resource that would aid other students. Students are required to use GitHub for their final projects, which will be publicly available, unless they have special considerations (e.g. proprietary data).
 
-# 3. Assignments & Final Project
+# 3. Curriculum
+
+# 4. Assignments & Final Project
