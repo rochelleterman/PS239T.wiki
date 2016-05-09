@@ -1,3 +1,9 @@
+# Table of Contens
+
+* [1. Logistics](#1-logistics)
+* [2. Curriculum](#2-curriculum)
+* [3. Assignments & Final Projects](#3-assignments--final-project)
+
 # 1. Logistics
 
 ### The Room
