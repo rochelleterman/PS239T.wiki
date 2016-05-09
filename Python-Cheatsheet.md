@@ -1,6 +1,18 @@
-## Cheatsheets and resources
+## Table of Contents
 
-1. [Python'2.7'Quick'Reference'Sheet](http://sleet.aos.wisc.edu/~gpetty/wp/wp-content/uploads/2011/10/Python_qr.pdf), and
+*[External Cheat Sheets](#external-cheat-sheets)
+*[1. Types and Common Operators/Functions](#1-types-and-common-operators--functions)
+*[2. Strings](#2-strings)
+*[3. Lists](#3-lists)
+*[4. Dictionaries](#4-dictionaries)
+*[5. Conditionals](#5-conditionals)
+*[6. Functions](#6-functions)
+*[7. Loops](#7-loops)
+*[8. Files](#8-files)
+
+## External Cheat Sheets
+
+1. [Python 2.7 Quick Reference Sheet](http://sleet.aos.wisc.edu/~gpetty/wp/wp-content/uploads/2011/10/Python_qr.pdf]
 2. [Dave Child's Python cheatsheet](http://www.cheatography.com/davechild/cheat-sheets/python/)
 
 Also check out our list of resources [here](https://github.com/rochelleterman/PS239T/blob/master/C_resources.md)
@@ -181,7 +193,7 @@ DONUT
 2 'kiwis'
 ```
 
-## 7. Files
+## 8. Files
 
 * Read contents of file `example.txt` into variable `text`
 
