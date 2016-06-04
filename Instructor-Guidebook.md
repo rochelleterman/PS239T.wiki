@@ -73,15 +73,15 @@ During Summer:
 
 See [B_Install](B_Install.md) for current software.
 
-1. Python 
+Python 
 - We used Python 2 in 2015. In 2016 we switched to Python 3. 
 - Anaconda worked well for most students.
 - Ipython (Jupyter) Notebooks was our main platform; comes with anaconda.
 
-2. R
+R
 - R / Rstudio was unproblematic.
 
-3. Bash
+Bash
 - Gitbash for windows users was generally okay, although some had a few bugs running python scripts.
 
 ### 2.2 Course Sites
