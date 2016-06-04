@@ -103,10 +103,15 @@ All course materials will be posted on Github at https://github.com/rochelleterm
 
 We have materials for the following topics:
 
-1. APIs (New York Times API in Python)
-2. Webscraping (BeautifulSoup in Python)
-3. Computational Text Analysis (including a range of sub-topics, in R)
-4. QDA: Guest Speaker, Zawadi Rucks
-5. 
+| Topic                       | Language            | Taught | Assignment? | Guest Instructor | Notes                                                                                                                                                                                                               |
+|-----------------------------|---------------------|--------|-------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| APIs                        | Python, R           | 2015   | Yes         | NA               | We have materials on API requests in BOTH Python and R. In 2015 we used the Python version.                                                                                                                         |
+| Webscraping                 | Pythong             | 2015   | Yes         | NA               |                                                                                                                                                                                                                     |
+| Computational Text Analysis | R                   | 2015   | See Notes   | NA               | Materials taken from a week-long intensive, so there's too much to be taught in one week. In 2015, students were encouraged to look through extra materials and do *some* analysis on any corpus as the assignment. |
+| GeoSpatial                  | R                   | 2015   | No          | Shinhye Choi     | Code in repo                                                                                                                                                                                                        |
+| Qualitative Data Analysis   | AtlasTI, Dedoose(?) | 2015   | No          | Zawadi Rucks     | Slides in repo                                                                                                                                                                                                      |
+| Git / Github                | Git / bash          | 2015   | See Notes   | NA               | In 2015, students had to use github for their final projects                                                                                                                                                        |
+| Big Data / Efficiency       | R                   | NA     | See Notes   | NA               | Never taught, but we have lecture materials and an assignment in the Repo                                                                                                                                           |
+| Mechanical Turk / Qualtrics |                     | 2016?  |             |                  |                                                                                                                                                                                                                     |
 
 # 4. Assignments & Final Project
