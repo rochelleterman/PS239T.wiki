@@ -29,6 +29,9 @@ During Summer:
 - [ ] finalize (or at least schedule) assignments and final project
 - [ ] update and test your own installations
 
+At the end of the fall:
+- [ ] branch off (archive) a copy of the course (see Fall 2015 branch for example)
+
 
 # 1. Logistics
 
